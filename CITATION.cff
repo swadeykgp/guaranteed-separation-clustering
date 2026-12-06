@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the ICEdge 2026 paper."
+title: "Guaranteed-Separation Clustering"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Dey
+    given-names: Swarnava
+    orcid: "https://orcid.org/0000-0002-3988-1445"
+  - family-names: Dasgupta
+    given-names: Pallab
+  - family-names: Chakrabarti
+    given-names: Partha P.
+conference: "2nd International Conference on Intelligent Computing and Systems at the Edge (ICEdge 2026)"
